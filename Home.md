@@ -1,0 +1,9 @@
+# Bienvenue au projet-ROS industriels wiki!
+
+***
+
+Nous avons trois projets concernant Ros robot industriel 
+
+1. [ROS pour robots Staubli](https://github.com/aip-primeca-occitanie/ROS-industriel/tree/master/Ros%20Staubli)
+2. ROS pour robots kuka
+3. ROS et Yaskawa.
